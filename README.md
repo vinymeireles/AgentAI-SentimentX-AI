@@ -1,12 +1,16 @@
-### Projeto: **SentimentX AI — Sistema de Análise de Sentimentos Multiagente**
+### Projeto: **⭐SentimentX AI — Sistema de Análise de Sentimentos Multiagente**
 
 O **SentimentX AI** é um sistema baseado em **IA Multiagente** desenvolvido para analisar automaticamente o sentimento de milhares de avaliações reais de produtos do e-commerce brasileiro, utilizando o dataset da **Lojas Americanas (B2W)** com mais de **130 mil reviews de clientes**.
 
 O sistema interpreta opiniões, identifica padrões de satisfação, detecta problemas recorrentes e gera relatórios profissionais em Markdown e PDF automaticamente.
 
+<p align="center">
+  <img src="Img/logoAI.png" alt="AgentAI Biz Logo" width="320"/>
+</p>
+
 ---
 
-##🧭 Desafio Atual das Empresas e E-commerce
+## 🧭 Desafio Atual das Empresas e E-commerce
 
 As empresas precisam entender rapidamente:
 
@@ -28,7 +32,7 @@ O **SentimentX AI** resolve isso com **automação completa**, análise profunda
 
 ---
 
-##⚙️ Desafios Encontrados no Dataset da Lojas Americanas
+## ⚙️ Desafios Encontrados no Dataset da Lojas Americanas
 
 O dataset oficial possui mais de **130 mil avaliações**, com:
 
@@ -48,24 +52,24 @@ Esses desafios levaram à criação de um pipeline projetado para:
 
 ---
 
-##🤖 Arquitetura Multiagente — O cérebro da plataforma
+## 🤖 Arquitetura Multiagente — O cérebro da plataforma
 
 O SentimentX AI utiliza agentes especializados que atuam em conjunto:
 
-###**ReviewCleanerAgent**
+### **ReviewCleanerAgent**
 Limpa comentários, remove ruídos, normaliza textos e prepara os dados.
 
-###**SentimentAnalyzerAgent**
+### **SentimentAnalyzerAgent**
 Aplica modelos de IA (VADER + LLM) para classificar emoções:  
 **Positivo — Neutro — Negativo**
 
-###**InsightsAgent**
+### **InsightsAgent**
 Gera insights automáticos, detecta padrões, repetições e causas comuns.
 
-###**ReportAgent**
+### **ReportAgent**
 Constrói relatórios profissionais em **Markdown** e automaticamente converte em **PDF**.
 
-###**DashboardAgent**
+### **DashboardAgent**
 Monta gráficos de:
 
 - Distribuição de sentimentos  
@@ -75,7 +79,7 @@ Monta gráficos de:
 
 ---
 
-##🎯 Objetivos Principais
+## 🎯 Objetivos Principais
 
 O SentimentX AI foi criado para:
 
@@ -91,7 +95,7 @@ Ele reduz drasticamente o tempo de análise e aumenta a qualidade das decisões.
 
 ---
 
-##💡 Tecnologia e Metodologia
+## 💡 Tecnologia e Metodologia
 
 O sistema utiliza:
 
@@ -112,7 +116,7 @@ O sistema utiliza:
 
 ---
 
-##🚀 Resultados Esperados
+## 🚀 Resultados Esperados
 
 Com o SentimentX AI, é possível:
 
@@ -127,7 +131,7 @@ Com o SentimentX AI, é possível:
 
 ---
 
-##🗂️ Conclusão
+## 🗂️ Conclusão
 
 O **SentimentX AI** inaugura um novo padrão de inteligência para o varejo e e-commerce.
 

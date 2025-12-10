@@ -1,0 +1,22 @@
+AgentAI Sentiment
+=================
+Projeto baseado em AgentAI Marketing — Streamlit + CrewAI + fallback local.
+
+Instalação:
+pip install -r requirements.txt
+
+Uso:
+1. Baixe o dataset Olist (Kaggle) e coloque o CSV (por ex. order_reviews.csv) em data/
+2. Ajuste o caminho no app ou passe via input
+3. Rode: streamlit run app_sentiment.py
+4. Login padrão: admin / admin123
+
+Arquitetura:
+- app_sentiment.py: Streamlit UI, login, formulários, tabs e integração com CrewAI
+- sentiment_components.py: agentes CrewAI e fallback local
+- sentiment_tasks.py: tarefas com expected_output
+- sentiment_tools.py: pipeline VADER + helpers
+- sentiment_utils.py: I/O e conversão md→pdf
+
+Obs.: o projeto espera que você baixe o dataset Olist do Kaggle e coloque o CSV (ex.: olist_order_reviews_dataset.csv) na pasta data/
+ou informe o caminho no app. Também pode apontar para um subset local.

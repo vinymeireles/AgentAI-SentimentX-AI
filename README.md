@@ -144,5 +144,5 @@
     
 📍 **Autor:** [Paulo Vinicius Meireles]  
 📫 **Contato:** ✉️ viniciusmeireles@gmail.com
-🧩 **Framework Base:** [CrewAI](https://github.com/vinymeireles/SentimentXAI)
+🧩 **Framework Base:** [CrewAI](https://github.com/vinymeireles/SentimentX-AI)
 📅 **Versão:** 1.0  - 2026
